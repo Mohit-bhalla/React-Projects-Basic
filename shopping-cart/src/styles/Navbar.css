@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    height: 60px;
+    background-color: orange;
+    width: 100%;
+}
+.nav-box{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.shop-name{
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+    margin: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+.cart{
+cursor: pointer;
+color: white;
+margin: 10px;
+}
+.cart span:nth-child(1){
+    font-size: 2rem;
+}
+.cart span:nth-child(2){
+    padding: 0 5px;
+    background-color: rgb(226, 17, 17);
+    font-weight: bolder;
+    border-radius: 50%;
+    position: relative;
+top: -15px;
+}

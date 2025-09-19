@@ -1,0 +1,54 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+body{
+    max-width:30vw;
+    margin:0 auto;
+}
+h1{
+    background-color: #e90707;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+input{
+    width: 100%;
+    padding: 5px;
+margin-bottom: 15px;
+}
+.btn{
+    padding: 10px 5px;
+    width: 100%;
+    background-color: #e86060;
+}
+ul.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  ul.list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  ul.list li span {
+    display: inline-block;
+  }
+  
+  ul.list li button {
+    background-color: #FF4444;
+    border: none;
+    padding: 5px 10px;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  ul.list li button:hover {
+    background-color: #cc0000;
+  }
