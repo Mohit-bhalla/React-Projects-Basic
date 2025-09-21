@@ -2,8 +2,8 @@ import React, { useState } from 'react'
 import "./Weather.css"
 const Weather = () => {
     const api={
-        base:"https://api.openweathermap.org/data/2.5/",
-        key:"6b7d41754d35f74436ce69385471e445"
+
+        
     }
     const [query,setQuery]=useState("")
     const [weather,setWeather]=useState({})
